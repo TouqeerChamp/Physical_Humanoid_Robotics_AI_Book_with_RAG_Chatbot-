@@ -1,0 +1,259 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "05bc93e4": [
+      628
+    ],
+    "0e384e19": [
+      976
+    ],
+    "5a41af3f": [
+      534
+    ],
+    "5e95c892": [
+      647
+    ],
+    "6cb27e72": [
+      681
+    ],
+    "7706f7c4": [
+      503
+    ],
+    "85be18e3": [
+      86
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "ac719ea1": [
+      255
+    ],
+    "c377a04b": [
+      361
+    ],
+    "cc94f350": [
+      300
+    ],
+    "d849cc5e": [
+      874
+    ],
+    "ebeed5b8": [
+      95
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.81bb5b7f.js",
+          "hash": "82354c6903cc3262",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/a94703ab.81bb5b7f.js"
+        }
+      ]
+    },
+    "86": {
+      "js": [
+        {
+          "file": "assets/js/85be18e3.8cc1278f.js",
+          "hash": "03017235f459f3fb",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/85be18e3.8cc1278f.js"
+        }
+      ]
+    },
+    "95": {
+      "js": [
+        {
+          "file": "assets/js/ebeed5b8.2f72fe89.js",
+          "hash": "da0437b3ede21d2e",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/ebeed5b8.2f72fe89.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.e0e0f1db.js",
+          "hash": "85125c5c4ca59967",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/a7bd4aaa.e0e0f1db.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.166eeaa4.js",
+          "hash": "dbcfc6144d037d53",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/237.166eeaa4.js"
+        }
+      ]
+    },
+    "255": {
+      "js": [
+        {
+          "file": "assets/js/ac719ea1.964b28ab.js",
+          "hash": "ecf06ba4dd689589",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/ac719ea1.964b28ab.js"
+        }
+      ]
+    },
+    "300": {
+      "js": [
+        {
+          "file": "assets/js/cc94f350.ed0a1d01.js",
+          "hash": "cad9c3446bd91d35",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/cc94f350.ed0a1d01.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.67e128d9.js",
+          "hash": "37c362fb16259995",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/runtime~main.67e128d9.js"
+        }
+      ]
+    },
+    "361": {
+      "js": [
+        {
+          "file": "assets/js/c377a04b.81a8f8cc.js",
+          "hash": "d2d73bac26fdd45f",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/c377a04b.81a8f8cc.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.e14e44b8.js",
+          "hash": "5e401c6942f28701",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/17896441.e14e44b8.js"
+        }
+      ]
+    },
+    "503": {
+      "js": [
+        {
+          "file": "assets/js/7706f7c4.3283c3e7.js",
+          "hash": "d2120d3db7bff579",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/7706f7c4.3283c3e7.js"
+        }
+      ]
+    },
+    "534": {
+      "js": [
+        {
+          "file": "assets/js/5a41af3f.bf5b6a3f.js",
+          "hash": "61f0577f6517ecee",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/5a41af3f.bf5b6a3f.js"
+        }
+      ]
+    },
+    "628": {
+      "js": [
+        {
+          "file": "assets/js/05bc93e4.389e9c63.js",
+          "hash": "5232533935c0228e",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/05bc93e4.389e9c63.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.d65ff730.js",
+          "hash": "e1ee61adbffcdd18",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/5e95c892.d65ff730.js"
+        }
+      ]
+    },
+    "681": {
+      "js": [
+        {
+          "file": "assets/js/6cb27e72.1335343b.js",
+          "hash": "21c842f576265557",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/6cb27e72.1335343b.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.8f91fc15.js",
+          "hash": "a3c4af4fd62228b2",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/aba21aa0.8f91fc15.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.3d5afe6e.js",
+          "hash": "4cb4ed038edad60d",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/main.3d5afe6e.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.ade21031.css",
+          "hash": "4691e5dab1602793",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/css/styles.ade21031.css"
+        }
+      ]
+    },
+    "874": {
+      "js": [
+        {
+          "file": "assets/js/d849cc5e.f0ab74a5.js",
+          "hash": "755d13ea5abb9215",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/d849cc5e.f0ab74a5.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.52f1f75a.js",
+          "hash": "b68cc67b190e906e",
+          "publicPath": "/physical_ai_book_with_rag_chatbot_updated/assets/js/0e384e19.52f1f75a.js"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sample_chapter",
+  "title": "Introduction to Physical AI and Humanoid Robotics",
+  "description": "Chapter Overview",
+  "source": "@site/docs/sample_chapter.md",
+  "sourceDirName": ".",
+  "slug": "/sample_chapter",
+  "permalink": "/physical-ai-book/sample_chapter",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/TouqeerChamp/docs/sample_chapter.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

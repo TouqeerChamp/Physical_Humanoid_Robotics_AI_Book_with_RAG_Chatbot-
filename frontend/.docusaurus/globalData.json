@@ -1,0 +1,77 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/physical_ai_book_with_rag_chatbot_updated/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/physical_ai_book_with_rag_chatbot_updated/",
+          "mainDocId": "index",
+          "docs": [
+            {
+              "id": "chapter-02-hardware",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-02-hardware",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-03-ros2",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-03-ros2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-04-vision",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-04-vision",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-05-control",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-05-control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-06-ai-integration",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-06-ai-integration",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-07-navigation",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-07-navigation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-08-ethics",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/chapter-08-ethics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "conclusion",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/conclusion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "index",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/"
+            },
+            {
+              "id": "intro",
+              "path": "/physical_ai_book_with_rag_chatbot_updated/intro",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/physical_ai_book_with_rag_chatbot_updated/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

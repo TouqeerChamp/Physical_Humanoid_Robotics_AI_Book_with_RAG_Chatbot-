@@ -1,0 +1,98 @@
+{
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug-d8d": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/config-152": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/content-929": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    },
+    "__props": "__props---physical-ai-book-with-rag-chatbot-updated-docusaurus-debug-content-669-179"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/globalData-49b": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/metadata-304": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/registry-2b4": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/__docusaurus/debug/routes-4da": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-docusaurus-debugb-38-bb0"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/-29b": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---physical-ai-book-with-rag-chatbot-updated-aba-f20"
+    }
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/-5cd": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---physical-ai-book-with-rag-chatbot-updated-770-506"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/-e22": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-02-hardware-96f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-02-hardwareebe-411"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-03-ros2-fd0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-03-ros-25-a-4-112"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-04-vision-5a0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-04-vision-05-b-067"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-05-control-f55": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-05-controlac-7-b96"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-06-ai-integration-9e0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-06-ai-integration-6-cb-9e2"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-07-navigation-178": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-07-navigationcc-9-bcf"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/chapter-08-ethics-415": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-chapter-08-ethicsd-84-04d"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/conclusion-71e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-conclusion-85-b-772"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/intro-68e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-intro-0-e-3-d45"
+  },
+  "/physical_ai_book_with_rag_chatbot_updated/-d36": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-book-with-rag-chatbot-updated-c-37-74e"
+  }
+}
